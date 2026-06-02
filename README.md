@@ -10,7 +10,6 @@ MCP (Model Context Protocol) server for Magento 2. Exposes store data and operat
 ## Installation
 
 ```bash
-bin/magento module:enable Mcp_Core
 bin/magento setup:upgrade
 bin/magento cache:clean
 ```
