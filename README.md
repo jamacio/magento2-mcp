@@ -92,6 +92,7 @@ Generate a token from **System > Extensions > Integrations** in the Magento Admi
 | `get_admins`              | List admin users            |
 | `get_locked_admins`       | List locked admin users     |
 | `get_system_versions`     | List system module versions |
+| `get_logs`                | List and read log files     |
 | `get_stores`              | List store views            |
 
 ## MCP Client Configuration

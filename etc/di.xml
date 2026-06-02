@@ -26,6 +26,7 @@
                 <item name="get_locked_admins" xsi:type="object">Jamacio\Mcp\Model\Tool\GetLockedAdmins</item>
                 <item name="get_system_versions" xsi:type="object">Jamacio\Mcp\Model\Tool\GetSystemVersions</item>
                 <item name="get_stores" xsi:type="object">Jamacio\Mcp\Model\Tool\GetStores</item>
+                <item name="get_logs" xsi:type="object">Jamacio\Mcp\Model\Tool\GetLogs</item>
             </argument>
         </arguments>
     </type>
