@@ -1,0 +1,38 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:framework:ObjectManager/etc/config.xsd">
+
+    <preference for="Jamacio\Mcp\Api\ToolResultInterface"
+                type="Jamacio\Mcp\Model\ToolResult"/>
+
+    <type name="Jamacio\Mcp\Model\ToolRegistry">
+        <arguments>
+            <argument name="tools" xsi:type="array">
+                <item name="get_orders" xsi:type="object">Jamacio\Mcp\Model\Tool\GetOrders</item>
+                <item name="get_order_items" xsi:type="object">Jamacio\Mcp\Model\Tool\GetOrderItems</item>
+                <item name="get_quotes" xsi:type="object">Jamacio\Mcp\Model\Tool\GetQuotes</item>
+                <item name="get_quote_items" xsi:type="object">Jamacio\Mcp\Model\Tool\GetQuoteItems</item>
+                <item name="get_creditmemos" xsi:type="object">Jamacio\Mcp\Model\Tool\GetCreditmemos</item>
+                <item name="get_products" xsi:type="object">Jamacio\Mcp\Model\Tool\GetProducts</item>
+                <item name="get_categories" xsi:type="object">Jamacio\Mcp\Model\Tool\GetCategories</item>
+                <item name="get_product_prices" xsi:type="object">Jamacio\Mcp\Model\Tool\GetProductPrices</item>
+                <item name="get_product_tier_prices" xsi:type="object">Jamacio\Mcp\Model\Tool\GetProductTierPrices</item>
+                <item name="get_tax_rules" xsi:type="object">Jamacio\Mcp\Model\Tool\GetTaxRules</item>
+                <item name="get_stock_single_stock" xsi:type="object">Jamacio\Mcp\Model\Tool\GetStockSingleStock</item>
+                <item name="get_customers" xsi:type="object">Jamacio\Mcp\Model\Tool\GetCustomers</item>
+                <item name="get_cart_price_rules" xsi:type="object">Jamacio\Mcp\Model\Tool\GetCartPriceRules</item>
+                <item name="get_coupons" xsi:type="object">Jamacio\Mcp\Model\Tool\GetCoupons</item>
+                <item name="get_admins" xsi:type="object">Jamacio\Mcp\Model\Tool\GetAdmins</item>
+                <item name="get_locked_admins" xsi:type="object">Jamacio\Mcp\Model\Tool\GetLockedAdmins</item>
+                <item name="get_system_versions" xsi:type="object">Jamacio\Mcp\Model\Tool\GetSystemVersions</item>
+                <item name="get_stores" xsi:type="object">Jamacio\Mcp\Model\Tool\GetStores</item>
+            </argument>
+        </arguments>
+    </type>
+
+    <type name="Jamacio\Mcp\Model\Router">
+        <arguments>
+            <argument name="serverInstructions" xsi:type="string">Magento 2 MCP Server. Use available tools to interact with the Magento store.</argument>
+        </arguments>
+    </type>
+</config>
