@@ -4,10 +4,12 @@ declare(strict_types=1);
 
 namespace Jamacio\Mcp\Model;
 
+use Jamacio\Mcp\Model\DynamicTool\DynamicToolRegistry;
+
 class Router
 {
     public function __construct(
-        private readonly ToolRegistry $toolRegistry,
+        private readonly DynamicToolRegistry $toolRegistry,
         private readonly string $serverInstructions = ''
     ) {
     }
